@@ -1,0 +1,6 @@
+.venv/
+.models/
+config*.json
+
+.idea
+.DS_Store
